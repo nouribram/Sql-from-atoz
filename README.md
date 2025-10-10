@@ -10,6 +10,4 @@
 <img width="1080" height="1080" alt="6" src="https://github.com/user-attachments/assets/bb9023f1-9890-45e9-b41b-9f9efe621678" />
 <img width="1080" height="1080" alt="7" src="https://github.com/user-attachments/assets/1fe1193a-4be1-4912-ba92-7349ddfabc84" />
 <img width="1080" height="1080" alt="8" src="https://github.com/user-attachments/assets/26907f22-21eb-4e0b-818b-46eceb66a6ac" />
-
-
 <img width="1080" height="1080" alt="9" src="https://github.com/user-attachments/assets/df355c42-f06b-49d9-9ba2-0c8fbecebe9b" />
