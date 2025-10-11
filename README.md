@@ -13,7 +13,6 @@
 <img width="1080" height="1080" alt="9" src="https://github.com/user-attachments/assets/df355c42-f06b-49d9-9ba2-0c8fbecebe9b" />
 
 <h2>Scalable System Design </h2>
-
 <img width="1080" height="1080" alt="0" src="https://github.com/user-attachments/assets/702b291f-eec2-4555-8863-a04aeb9e1951" />
 <img width="1080" height="1080" alt="1" src="https://github.com/user-attachments/assets/859661f7-0fd2-41f2-9bc7-d8899a959d3f" />
 <img width="1080" height="1080" alt="2" src="https://github.com/user-attachments/assets/561623b1-9301-4436-b75f-d5e293902651" />
