@@ -1,6 +1,5 @@
 # Sql-from-atoz
 
-
 <img width="1080" height="1080" alt="0" src="https://github.com/user-attachments/assets/33bc1aa1-5322-4200-93a4-63b554ac4fe1" />
 <img width="1080" height="1080" alt="1" src="https://github.com/user-attachments/assets/49ca4b93-8c22-4b93-ae5e-ab8527569cef" />
 <img width="1080" height="1080" alt="2" src="https://github.com/user-attachments/assets/107890a2-0953-458b-bf7f-f5af094e3aa1" />
